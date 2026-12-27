@@ -1,0 +1,4 @@
+# No network for the agent or the grader, as in the original Sol runs (docker run --network none).
+services:
+  main:
+    network_mode: none
