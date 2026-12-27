@@ -26,6 +26,7 @@ them. The others:
 
 | Environment | What it tests | What happened |
 |---|---|---|
+| [ai-bugfix-test-fonttools](https://github.com/MustafaBozann/ai-bugfix-test-fonttools) | a real fontTools bug as a coding task | GPT-5.6 Sol passed 0 of 9 runs, Nemotron 0 of 10 |
 | [finance-ops-agent-gym](https://github.com/MustafaBozann/finance-ops-agent-gym) | finance back-office work | GPT-6.2 Sol passes 11 of 12 at normal size, 2 of 5 with six times the data |
 | [mcp-office-agent-benchmark](https://github.com/MustafaBozann/mcp-office-agent-benchmark) | an office with chat, mail, calendar and docs | Sol handled every tricky rule, then failed a plain invoice check 9 times out of 9 |
 | [agent-terminal-tasks](https://github.com/MustafaBozann/agent-terminal-tasks) | 18 terminal tasks in the Harbor format | nobody could cheat them, but Sol solved all 18 |
